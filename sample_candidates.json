@@ -1,0 +1,697 @@
+[
+  {
+    "candidate_id": "CAND_0000001",
+    "profile": {
+      "anonymized_name": "Siddharth Sharma",
+      "headline": "Lead Applied ML Engineer | Search & Recommendation Systems",
+      "summary": "Applied Machine Learning Engineer with 7+ years of experience specializing in search, ranking, and information retrieval. Designed and deployed end-to-end vector search pipelines processing millions of daily queries at ScaleProduct Corp.",
+      "location": "Pune",
+      "country": "India",
+      "years_of_experience": 7.5,
+      "current_title": "Lead ML Engineer",
+      "current_company": "ScaleProduct Corp",
+      "current_company_size": "500-1000",
+      "current_industry": "Internet / E-commerce"
+    },
+    "career_history": [
+      {
+        "company": "ScaleProduct Corp",
+        "title": "Lead Machine Learning Engineer",
+        "dates": "2023-01 to Present",
+        "duration_months": 41,
+        "industry": "E-commerce",
+        "company_size": "500-1000",
+        "description": "Shipped end-to-end vector search ranking system utilizing embeddings-based retrieval and hybrid search. Improved search MRR by 14% and NDCG@10 by 9% using Learning to Rank (XGBoost) and PEFT fine-tuning. Managed high-throughput inference services on AWS."
+      },
+      {
+        "company": "AdTech Product Co",
+        "title": "Senior ML Engineer",
+        "dates": "2020-03 to 2022-12",
+        "duration_months": 33,
+        "industry": "Advertising",
+        "company_size": "100-200",
+        "description": "Designed real-time click-through-rate prediction models in Python. Implemented embeddings-based retrieval using Milvus and Pinecone. Used A/B testing to validate statistical power of neural ranking models."
+      },
+      {
+        "company": "EarlyProduct Inc",
+        "title": "Software Engineer (ML)",
+        "dates": "2018-06 to 2020-02",
+        "duration_months": 20,
+        "industry": "Software",
+        "company_size": "10-50",
+        "description": "Built core Python backend services and helped migrate heuristic search to dense vector retrieval using Faiss. Authored evaluation framework including MAP and NDCG metrics."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Indian Institute of Technology (IIT) Bombay",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Science",
+        "years": "2014-2018",
+        "tier": "tier_1"
+      }
+    ],
+    "skills": [
+      { "name": "Python", "proficiency": "expert", "endorsements": 45, "duration_months": 90 },
+      { "name": "Milvus", "proficiency": "advanced", "endorsements": 18, "duration_months": 36 },
+      { "name": "Pinecone", "proficiency": "advanced", "endorsements": 12, "duration_months": 24 },
+      { "name": "XGBoost", "proficiency": "advanced", "endorsements": 22, "duration_months": 48 },
+      { "name": "Information Retrieval", "proficiency": "expert", "endorsements": 30, "duration_months": 60 },
+      { "name": "A-B Testing", "proficiency": "advanced", "endorsements": 15, "duration_months": 36 }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 95,
+      "last_active_date": "2026-06-15",
+      "recruiter_response_rate": 92,
+      "avg_response_time_hours": 1.2,
+      "notice_period_days": 15,
+      "willing_to_relocate": true,
+      "preferred_work_mode": "hybrid",
+      "github_activity_score": 85,
+      "interview_completion_rate": 90,
+      "offer_acceptance_rate": 80,
+      "search_appearance_30d": 140,
+      "saved_by_recruiters_30d": 24,
+      "expected_salary_range_inr_lpa": [32.0, 42.0],
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true,
+      "open_to_work_flag": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000002",
+    "profile": {
+      "anonymized_name": "Rohan Gupta (Keyword Stuffer)",
+      "headline": "Lead Strategy Analyst & Marketing Expert",
+      "summary": "Experienced marketing and business operations strategist with hands-on exposure to latest generative AI tools. Skilled in Pinecone, Milvus, Qdrant, embeddings, hybrid search, NDCG evaluation, LLMs.",
+      "location": "Delhi",
+      "country": "India",
+      "years_of_experience": 3.0,
+      "current_title": "Marketing Analyst",
+      "current_company": "Growth Agency",
+      "current_company_size": "50-100",
+      "current_industry": "Marketing"
+    },
+    "career_history": [
+      {
+        "company": "Growth Agency",
+        "title": "Marketing & Strategy Specialist",
+        "dates": "2023-06 to Present",
+        "duration_months": 36,
+        "industry": "Marketing",
+        "company_size": "50-100",
+        "description": "Led email campaign optimization and client outreach strategies. Followed tutorials on using Pinecone and LangChain to automate blog copy summaries. Conducted simple evaluation of content density."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Delhi University",
+        "degree": "B.Com",
+        "field_of_study": "Commerce",
+        "years": "2020-2023",
+        "tier": "tier_3"
+      }
+    ],
+    "skills": [
+      { "name": "Milvus", "proficiency": "expert", "duration_months": 180, "endorsements": 0 },
+      { "name": "Pinecone", "proficiency": "expert", "duration_months": 180, "endorsements": 0 },
+      { "name": "Vector Databases", "proficiency": "expert", "duration_months": 180, "endorsements": 0 },
+      { "name": "Python", "proficiency": "expert", "duration_months": 180, "endorsements": 0 }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 70,
+      "last_active_date": "2026-05-10",
+      "recruiter_response_rate": 40,
+      "avg_response_time_hours": 48.0,
+      "notice_period_days": 90,
+      "willing_to_relocate": false,
+      "preferred_work_mode": "remote",
+      "github_activity_score": 10,
+      "interview_completion_rate": 30,
+      "offer_acceptance_rate": 50,
+      "search_appearance_30d": 12,
+      "saved_by_recruiters_30d": 1,
+      "expected_salary_range_inr_lpa": [25.0, 35.0],
+      "verified_email": true,
+      "verified_phone": false,
+      "linkedin_connected": false,
+      "open_to_work_flag": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000003",
+    "profile": {
+      "anonymized_name": "Aman Verma (Services Heavy)",
+      "headline": "Senior Software Consultant at TCS",
+      "summary": "10 years in IT Consulting helping corporate clients with core software development. Expert in Python, database migrations, and modern web frameworks.",
+      "location": "Mumbai",
+      "country": "India",
+      "years_of_experience": 10.0,
+      "current_title": "Technical Lead",
+      "current_company": "TCS",
+      "current_company_size": "10000+",
+      "current_industry": "Information Technology Services"
+    },
+    "career_history": [
+      {
+        "company": "TCS (Tata Consultancy Services)",
+        "title": "Technical Lead / Senior Developer",
+        "dates": "2019-01 to Present",
+        "duration_months": 89,
+        "industry": "IT Services",
+        "company_size": "10000+",
+        "description": "Contracted to international enterprise clients. Maintained secure backend databases and wrote Python scripts for ETL processing. Successfully added Pinecone as a caching database for one offshore pilot project."
+      },
+      {
+        "company": "Infosys",
+        "title": "Systems Engineer",
+        "dates": "2016-06 to 2018-12",
+        "duration_months": 30,
+        "industry": "IT Services",
+        "company_size": "10000+",
+        "description": "Developed web applications and resolved custom bug tickets for banking clients using Java and Python. Worked on team-level standard procedures."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Pune University",
+        "degree": "B.E.",
+        "field_of_study": "Information Technology",
+        "years": "2012-2016",
+        "tier": "tier_3"
+      }
+    ],
+    "skills": [
+      { "name": "Python", "proficiency": "advanced", "endorsements": 8, "duration_months": 120 },
+      { "name": "Databases", "proficiency": "advanced", "endorsements": 10, "duration_months": 120 },
+      { "name": "Pinecone", "proficiency": "intermediate", "endorsements": 2, "duration_months": 12 }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 85,
+      "last_active_date": "2026-06-01",
+      "recruiter_response_rate": 80,
+      "avg_response_time_hours": 4.5,
+      "notice_period_days": 90,
+      "willing_to_relocate": true,
+      "preferred_work_mode": "hybrid",
+      "github_activity_score": 15,
+      "interview_completion_rate": 70,
+      "offer_acceptance_rate": 60,
+      "search_appearance_30d": 45,
+      "saved_by_recruiters_30d": 5,
+      "expected_salary_range_inr_lpa": [18.0, 24.0],
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true,
+      "open_to_work_flag": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000004",
+    "profile": {
+      "anonymized_name": "Dr. Prerna Rao (Academic-Only)",
+      "headline": "Postdoctoral Researcher in Neural Networks & Computer Vision",
+      "summary": "Ph.D. with 8 years of rigorous academic and research experience. Published 12 peer-reviewed IEEE papers on deep learning architectures for convolutional modeling. Zero industry deployment or product experience.",
+      "location": "Noida",
+      "country": "India",
+      "years_of_experience": 8.0,
+      "current_title": "Postdoctoral Researcher",
+      "current_company": "National Research Labs",
+      "current_company_size": "100-200",
+      "current_industry": "R&D / Education"
+    },
+    "career_history": [
+      {
+        "company": "National Research Labs",
+        "title": "Postdoctoral Researcher",
+        "dates": "2022-01 to Present",
+        "duration_months": 53,
+        "industry": "R&D",
+        "company_size": "100-200",
+        "description": "Conducted core research on deep learning-based image classification. Wrote custom training code in PyTorch. Published primary findings in peer-reviewed computer vision journals."
+      },
+      {
+        "company": "IIT Delhi",
+        "title": "Graduate Teaching & Research Assistant",
+        "dates": "2018-07 to 2021-12",
+        "duration_months": 41,
+        "industry": "Education",
+        "company_size": "1000+",
+        "description": "Instructed students on deep neural net concepts. Developed theoretical models for multi-object detection in videos. No production environments or deployment servers handled."
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Delhi",
+        "degree": "Ph.D.",
+        "field_of_study": "Neural Networks",
+        "years": "2018-2021",
+        "tier": "tier_1"
+      }
+    ],
+    "skills": [
+      { "name": "Python", "proficiency": "advanced", "endorsements": 80, "duration_months": 96 },
+      { "name": "PyTorch", "proficiency": "expert", "endorsements": 55, "duration_months": 72 },
+      { "name": "Computer Vision", "proficiency": "expert", "endorsements": 60, "duration_months": 72 }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 90,
+      "last_active_date": "2026-06-12",
+      "recruiter_response_rate": 85,
+      "avg_response_time_hours": 2.1,
+      "notice_period_days": 30,
+      "willing_to_relocate": true,
+      "preferred_work_mode": "remote",
+      "github_activity_score": 40,
+      "interview_completion_rate": 90,
+      "offer_acceptance_rate": 40,
+      "search_appearance_30d": 35,
+      "saved_by_recruiters_30d": 8,
+      "expected_salary_range_inr_lpa": [24.0, 30.0],
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true,
+      "open_to_work_flag": false
+    }
+  },
+  {
+    "candidate_id": "CAND_0000005",
+    "profile": {
+      "anonymized_name": "Kunal Goyal (LLM Wrapper Only)",
+      "headline": "Junior AI Dev | LangChain & OpenAI Specialist",
+      "summary": "Passionate developer specialized in constructing interactive AI applications. Heavy focus on LangChain, ChatGPT API prompts, and fast vectorizer setups. Less than 12 months total field experience.",
+      "location": "Hyderabad",
+      "country": "India",
+      "years_of_experience": 1.0,
+      "current_title": "AI App Intern",
+      "current_company": "AI Startlet",
+      "current_company_size": "1-10",
+      "current_industry": "Software"
+    },
+    "career_history": [
+      {
+        "company": "AI Startlet",
+        "title": "AI App Associate",
+        "dates": "2025-08 to Present",
+        "duration_months": 10,
+        "industry": "Software",
+        "company_size": "1-10",
+        "description": "Wrote simple Node/Python scripts wrapping openai-gpt web endpoints with LangChain. Deployed initial prototypes. Staged simple local databases."
+      }
+    ],
+    "education": [
+      {
+        "institution": "LPU",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Science",
+        "years": "2021-2025",
+        "tier": "tier_3"
+      }
+    ],
+    "skills": [
+      { "name": "LangChain", "proficiency": "advanced", "endorsements": 5, "duration_months": 10 },
+      { "name": "OpenAI API", "proficiency": "advanced", "endorsements": 4, "duration_months": 10 },
+      { "name": "Python", "proficiency": "intermediate", "endorsements": 3, "duration_months": 12 }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 82,
+      "last_active_date": "2026-06-16",
+      "recruiter_response_rate": 95,
+      "avg_response_time_hours": 0.5,
+      "notice_period_days": 15,
+      "willing_to_relocate": true,
+      "preferred_work_mode": "hybrid",
+      "github_activity_score": 75,
+      "interview_completion_rate": 85,
+      "offer_acceptance_rate": 90,
+      "search_appearance_30d": 90,
+      "saved_by_recruiters_30d": 12,
+      "expected_salary_range_inr_lpa": [8.0, 12.0],
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true,
+      "open_to_work_flag": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000006",
+    "profile": {
+      "anonymized_name": "Amit Bajaj (Dormant Lead)",
+      "headline": "Director of Technical Engineering & System Architecture",
+      "summary": "12+ years of veteran experience. Transitioned from senior ML systems coder to high-level Director and Lead Architect. Managing engineering teams and system layouts. Stated current role is non-coding for the past 24 months.",
+      "location": "Noida",
+      "country": "India",
+      "years_of_experience": 12.0,
+      "current_title": "Director of Engineering",
+      "current_company": "Enterprise AI Systems",
+      "current_company_size": "1000-5000",
+      "current_industry": "Enterprise Software"
+    },
+    "career_history": [
+      {
+        "company": "Enterprise AI Systems",
+        "title": "Director of Engineering",
+        "dates": "2024-01 to Present",
+        "duration_months": 29,
+        "industry": "Software",
+        "company_size": "1000-5000",
+        "description": "Oversaw global technical directions and hired team managers. No active hands-on coding. Defined architecture flow diagrams and budgets."
+      },
+      {
+        "company": "Enterprise AI Systems",
+        "title": "Lead Software Architect",
+        "dates": "2021-06 to 2023-12",
+        "duration_months": 30,
+        "industry": "Software",
+        "company_size": "1000-5000",
+        "description": "Architected high-level database flow charts and schema diagrams. Managed cross-team dependencies. Conducted zero active production code commits or deployments."
+      },
+      {
+        "company": "OldProduct Co",
+        "title": "Senior ML Systems Coder",
+        "dates": "2016-01 to 2021-05",
+        "duration_months": 65,
+        "industry": "Software",
+        "company_size": "200-500",
+        "description": "Designed search indexing clusters in Elasticsearch. Wrote active product code in Python and C++."
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Roorkee",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Science",
+        "years": "2010-2014",
+        "tier": "tier_1"
+      }
+    ],
+    "skills": [
+      { "name": "System Architecture", "proficiency": "expert", "endorsements": 60, "duration_months": 144 },
+      { "name": "Management", "proficiency": "expert", "endorsements": 50, "duration_months": 60 },
+      { "name": "Python", "proficiency": "advanced", "endorsements": 40, "duration_months": 144 }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 90,
+      "last_active_date": "2026-05-20",
+      "recruiter_response_rate": 60,
+      "avg_response_time_hours": 10.0,
+      "notice_period_days": 60,
+      "willing_to_relocate": false,
+      "preferred_work_mode": "onsite",
+      "github_activity_score": 10,
+      "interview_completion_rate": 50,
+      "offer_acceptance_rate": 40,
+      "search_appearance_30d": 30,
+      "saved_by_recruiters_30d": 4,
+      "expected_salary_range_inr_lpa": [45.0, 60.0],
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true,
+      "open_to_work_flag": false
+    }
+  },
+  {
+    "candidate_id": "CAND_0000007",
+    "profile": {
+      "anonymized_name": "Vikram Malhotra (Title Chaser)",
+      "headline": "Senior Search Relevance Engineer",
+      "summary": "6+ years experience in software engineering and ranking models. Fast mover who thrives in high-dynamic startup environments. Specializing in hybrid search and evaluation framework updates.",
+      "location": "Pune",
+      "country": "India",
+      "years_of_experience": 6.0,
+      "current_title": "Senior ML Engineer",
+      "current_company": "Startup Alpha",
+      "current_company_size": "10-50",
+      "current_industry": "Internet"
+    },
+    "career_history": [
+      {
+        "company": "Startup Alpha",
+        "title": "Senior ML Engineer",
+        "dates": "2025-06 to Present",
+        "duration_months": 12,
+        "industry": "Internet",
+        "company_size": "10-50",
+        "description": "Built vector database integration using Qdrant. Refined search relevance models."
+      },
+      {
+        "company": "Unicorn Beta",
+        "title": "ML Engineer",
+        "dates": "2024-04 to 2025-05",
+        "duration_months": 13,
+        "industry": "Software",
+        "company_size": "500-1000",
+        "description": "Wrote Python code for hybrid retrieval models merging BM25 and dense embeddings."
+      },
+      {
+        "company": "Company Gamma",
+        "title": "Software Engineer II",
+        "dates": "2022-09 to 2024-03",
+        "duration_months": 18,
+        "industry": "E-commerce",
+        "company_size": "100-200",
+        "description": "Integrated dense vector tools to index catalog terms. Added NDCG checks."
+      },
+      {
+        "company": "Startup Delta",
+        "title": "Software Engineer I",
+        "dates": "2021-04 to 2022-08",
+        "duration_months": 16,
+        "industry": "Internet",
+        "company_size": "10-50",
+        "description": "Developed server routes and trained standard regression classifiers."
+      }
+    ],
+    "education": [
+      {
+        "institution": "BITS Pilani",
+        "degree": "B.E.",
+        "field_of_study": "Computer Science",
+        "years": "2017-2021",
+        "tier": "tier_1"
+      }
+    ],
+    "skills": [
+      { "name": "Python", "proficiency": "advanced", "endorsements": 25, "duration_months": 72 },
+      { "name": "Qdrant", "proficiency": "advanced", "endorsements": 8, "duration_months": 12 },
+      { "name": "Vector Databases", "proficiency": "advanced", "endorsements": 10, "duration_months": 24 },
+      { "name": "NDCG", "proficiency": "intermediate", "endorsements": 4, "duration_months": 18 }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 90,
+      "last_active_date": "2026-06-14",
+      "recruiter_response_rate": 88,
+      "avg_response_time_hours": 1.5,
+      "notice_period_days": 15,
+      "willing_to_relocate": true,
+      "preferred_work_mode": "hybrid",
+      "github_activity_score": 60,
+      "interview_completion_rate": 80,
+      "offer_acceptance_rate": 70,
+      "search_appearance_30d": 110,
+      "saved_by_recruiters_30d": 16,
+      "expected_salary_range_inr_lpa": [28.0, 36.0],
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true,
+      "open_to_work_flag": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000008",
+    "profile": {
+      "anonymized_name": "Nisha Roy",
+      "headline": "Senior Analytics Engineer | Search Evaluation Systems",
+      "summary": "Applied ML specialist with 6+ years of industry experience. Deployed end-to-end vector embeddings search and hybrid IR algorithms under 30 days notice in Noida.",
+      "location": "Noida",
+      "country": "India",
+      "years_of_experience": 6.2,
+      "current_title": "Senior Search ML Developer",
+      "current_company": "Relevance AI",
+      "current_company_size": "200-500",
+      "current_industry": "Software"
+    },
+    "career_history": [
+      {
+        "company": "Relevance AI",
+        "title": "Senior Search ML Developer",
+        "dates": "2023-05 to Present",
+        "duration_months": 37,
+        "industry": "Software",
+        "company_size": "200-500",
+        "description": "Shipped hybrid search system utilizing dense query embeddings (Qdrant & Elasticsearch). Authored a custom A/B testing evaluation suite calculating real-time NDCG, MRR, and MAP values. Built LoRA fine-tuning workflows for query expansions."
+      },
+      {
+        "company": "RetailProduct Inc",
+        "title": "ML Engineer",
+        "dates": "2020-02 to 2023-04",
+        "duration_months": 38,
+        "industry": "E-commerce & Product",
+        "company_size": "500-1000",
+        "description": "Integrated vector-based visual product recommendations. Maintained Python endpoints and monitored ranking evaluation metrics."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Delhi Technological University (DTU)",
+        "degree": "B.Tech",
+        "field_of_study": "Computer Engineering",
+        "years": "2016-2020",
+        "tier": "tier_1"
+      }
+    ],
+    "skills": [
+      { "name": "Python", "proficiency": "expert", "endorsements": 30, "duration_months": 74 },
+      { "name": "Qdrant", "proficiency": "advanced", "endorsements": 10, "duration_months": 24 },
+      { "name": "Elasticsearch", "proficiency": "advanced", "endorsements": 15, "duration_months": 36 },
+      { "name": "A-B Testing", "proficiency": "expert", "endorsements": 12, "duration_months": 36 },
+      { "name": "NDCG", "proficiency": "advanced", "endorsements": 8, "duration_months": 24 }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 93,
+      "last_active_date": "2026-06-16",
+      "recruiter_response_rate": 90,
+      "avg_response_time_hours": 1.0,
+      "notice_period_days": 30,
+      "willing_to_relocate": true,
+      "preferred_work_mode": "hybrid",
+      "github_activity_score": 80,
+      "interview_completion_rate": 95,
+      "offer_acceptance_rate": 85,
+      "search_appearance_30d": 130,
+      "saved_by_recruiters_30d": 22,
+      "expected_salary_range_inr_lpa": [26.0, 34.0],
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true,
+      "open_to_work_flag": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000009",
+    "profile": {
+      "anonymized_name": "Arjun Nair (CV Specialist)",
+      "headline": "Lead Computer Vision Developer | Speech & Robotics",
+      "summary": "8 years of focused industrial research in computer vision, robotics, and audio speech detection. Deployed edge CNN models on cameras. No exposure to search, Information Retrieval, or vector databases.",
+      "location": "Bangalore",
+      "country": "India",
+      "years_of_experience": 8.0,
+      "current_title": "Lead Computer Vision Engineer",
+      "current_company": "RoboProduct Ltd",
+      "current_company_size": "100-200",
+      "current_industry": "Robotics"
+    },
+    "career_history": [
+      {
+        "company": "RoboProduct Ltd",
+        "title": "Lead Computer Vision Engineer",
+        "dates": "2021-08 to Present",
+        "duration_months": 58,
+        "industry": "Robotics",
+        "company_size": "100-200",
+        "description": "Shipped real-time obstacle avoidance models for warehouse robots. Optimized CNN models for edge cameras in C++ and Python."
+      },
+      {
+        "company": "SpeechCare Co",
+        "title": "Senior Speech Developer",
+        "dates": "2018-06 to 2021-07",
+        "duration_months": 37,
+        "industry": "Healthcare",
+        "company_size": "50-100",
+        "description": "Developed automatic speech recognition models for clinical transcription. Extracted acoustic features using deep neural networks."
+      }
+    ],
+    "education": [
+      {
+        "institution": "IIT Madras",
+        "degree": "M.Tech",
+        "field_of_study": "Systems & Control",
+        "years": "2016-2018",
+        "tier": "tier_1"
+      }
+    ],
+    "skills": [
+      { "name": "Python", "proficiency": "advanced", "endorsements": 35, "duration_months": 96 },
+      { "name": "Computer Vision", "proficiency": "expert", "endorsements": 45, "duration_months": 96 },
+      { "name": "Speech Recognition", "proficiency": "advanced", "endorsements": 20, "duration_months": 36 }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 92,
+      "last_active_date": "2026-06-05",
+      "recruiter_response_rate": 82,
+      "avg_response_time_hours": 3.0,
+      "notice_period_days": 45,
+      "willing_to_relocate": true,
+      "preferred_work_mode": "remote",
+      "github_activity_score": 65,
+      "interview_completion_rate": 88,
+      "offer_acceptance_rate": 72,
+      "search_appearance_30d": 60,
+      "saved_by_recruiters_30d": 8,
+      "expected_salary_range_inr_lpa": [35.0, 45.0],
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": true,
+      "open_to_work_flag": true
+    }
+  },
+  {
+    "candidate_id": "CAND_0000010",
+    "profile": {
+      "anonymized_name": "Priya Sen (Closed Proprietary)",
+      "headline": "Lead Database & IR Consultant",
+      "summary": "6+ years experienced systems development expert. Worked strictly on internal air-gapped secure enterprise proprietary databases with zero external validation, github tracks, public documentation, or talks available.",
+      "location": "Hyderabad",
+      "country": "India",
+      "years_of_experience": 6.5,
+      "current_title": "Lead Security Developer",
+      "current_company": "SecuredBank Gov",
+      "current_company_size": "5000-10000",
+      "current_industry": "Government & Banking"
+    },
+    "career_history": [
+      {
+        "company": "SecuredBank Gov",
+        "title": "Lead Security Developer",
+        "dates": "2020-03 to Present",
+        "duration_months": 75,
+        "industry": "Banking",
+        "company_size": "5000-10000",
+        "description": "Engineered closed proprietary database queries for internal transaction retrieval systems. Maintained air-gapped systems. No open-source activity or external validation permitted."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Osmania University",
+        "degree": "B.E.",
+        "field_of_study": "Computer Science",
+        "years": "2016-2020",
+        "tier": "tier_3"
+      }
+    ],
+    "skills": [
+      { "name": "Python", "proficiency": "advanced", "endorsements": 10, "duration_months": 78 },
+      { "name": "Databases", "proficiency": "expert", "endorsements": 25, "duration_months": 78 }
+    ],
+    "redrob_signals": {
+      "profile_completeness_score": 75,
+      "last_active_date": "2026-06-10",
+      "recruiter_response_rate": 70,
+      "avg_response_time_hours": 6.0,
+      "notice_period_days": 45,
+      "willing_to_relocate": false,
+      "preferred_work_mode": "onsite",
+      "github_activity_score": 0,
+      "interview_completion_rate": 75,
+      "offer_acceptance_rate": 55,
+      "search_appearance_30d": 15,
+      "saved_by_recruiters_30d": 2,
+      "expected_salary_range_inr_lpa": [25.0, 32.0],
+      "verified_email": true,
+      "verified_phone": true,
+      "linkedin_connected": false,
+      "open_to_work_flag": false
+    }
+  }
+]

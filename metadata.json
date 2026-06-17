@@ -1,0 +1,6 @@
+{
+  "name": "Candidate Ranker",
+  "description": "An offline candidate-ranking analytical engine and interactive validation sandbox for ranking candidates against custom job descriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
